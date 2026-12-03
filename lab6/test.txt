@@ -1,0 +1,18 @@
+3 3
+ABC
+A B 1
+B C 1
+C A 3
+A C
+6 8
+ABCDEF
+A F 100
+A E 30
+A C 10
+B C 5
+C D 50
+D E 20
+E F 60
+D F 10
+A F
+0 0
